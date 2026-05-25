@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memory Game</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="game">
+      <h1 class="game-title">Memory Game</h1>
+
+      <section class="game-panel">
+        <div class="game-stats">
+          <div class="stat-box">
+            <span class="stat-label">Час</span>
+            <span class="stat-value" id="timer">00:00</span>
+          </div>
+
+          <div class="stat-box">
+            <span class="stat-label">Ходи</span>
+            <span class="stat-value" id="moves">0</span>
+          </div>
+        </div>
+
+        <div class="game-actions">
+          <button class="game-btn" id="restart-button" type="button">
+            Нова гра
+          </button>
+        </div>
+      </section>
+
+      <p class="game-status" id="game-status">
+        Натисни “Нова гра”, щоб почати.
+      </p>
+
+      <section class="board" id="game-board" aria-label="Ігрове поле"></section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
